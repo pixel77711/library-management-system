@@ -26,3 +26,8 @@ import { PrismaModule } from '../prisma/prisma.module';
   exports: [AuthService, JwtModule, PassportModule],
 })
 export class AuthModule {}
+import { RolesGuard } from './roles.guard';
+
+// Inside @Module()
+providers: [AuthService, JwtStrategy, RolesGuard],
+exports: [AuthService, JwtModule, PassportModule, RolesGuard],

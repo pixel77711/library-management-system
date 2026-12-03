@@ -70,3 +70,5 @@ export class BooksController {
     return this.booksService.remove(id);
   }
 }
+import { Roles, Role } from '../auth/roles.decorator';
+import { RolesGuard } from '../auth/roles.guard';
